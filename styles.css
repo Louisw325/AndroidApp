@@ -1,0 +1,362 @@
+/* Nord Dark Theme Color Palette */
+:root {
+    --nord0: #2E3440;
+    --nord1: #3B4252;
+    --nord2: #434C5E;
+    --nord3: #4C566A;
+    --nord4: #D8DEE9;
+    --nord5: #E5E9F0;
+    --nord6: #ECEFF4;
+    --nord7: #8FBCBB;
+    --nord8: #88C0D0;
+    --nord9: #81A1C1;
+    --nord10: #5E81AC;
+    --nord11: #BF616A;
+    --nord12: #D08770;
+    --nord13: #EBCB8B;
+    --nord14: #A3BE8C;
+    --nord15: #B48EAD;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: var(--nord0);
+    color: var(--nord4);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    background: var(--nord1);
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--nord8);
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: var(--nord4);
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+.total-section {
+    margin-bottom: 30px;
+}
+
+.total-card {
+    background: linear-gradient(135deg, var(--nord10), var(--nord9));
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.total-label {
+    font-size: 1.2rem;
+    color: var(--nord6);
+    font-weight: 500;
+}
+
+.total-amount {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--nord6);
+}
+
+.capture-section {
+    background: var(--nord1);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--nord8);
+    color: var(--nord0);
+}
+
+.btn-primary:hover {
+    background: var(--nord7);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.btn-secondary {
+    background: var(--nord3);
+    color: var(--nord4);
+}
+
+.btn-secondary:hover {
+    background: var(--nord2);
+}
+
+.btn-danger {
+    background: var(--nord11);
+    color: var(--nord6);
+    font-size: 0.9rem;
+    padding: 8px 16px;
+}
+
+.btn-danger:hover {
+    background: #a54e56;
+}
+
+.expenses-section {
+    background: var(--nord1);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    color: var(--nord8);
+    font-size: 1.8rem;
+}
+
+.expenses-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--nord3);
+}
+
+.empty-state svg {
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.empty-state p {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.empty-subtitle {
+    font-size: 0.9rem;
+    opacity: 0.7;
+}
+
+.expense-card {
+    background: var(--nord2);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.expense-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.expense-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: var(--nord0);
+}
+
+.expense-details {
+    padding: 15px;
+}
+
+.expense-amount {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--nord14);
+    margin-bottom: 5px;
+}
+
+.expense-description {
+    color: var(--nord4);
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+}
+
+.expense-timestamp {
+    color: var(--nord3);
+    font-size: 0.85rem;
+}
+
+.expense-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.btn-small {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    background: var(--nord1);
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    color: var(--nord8);
+    margin-bottom: 20px;
+}
+
+.preview-container {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--nord0);
+}
+
+#previewImage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--nord4);
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--nord3);
+    border-radius: 8px;
+    background: var(--nord0);
+    color: var(--nord4);
+    font-size: 1rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--nord8);
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+/* Camera Modal */
+.camera-modal .modal-content {
+    max-width: 800px;
+}
+
+.camera-container {
+    background: var(--nord0);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#cameraStream {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .total-card {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .total-amount {
+        font-size: 2rem;
+    }
+
+    .expenses-list {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        width: 95%;
+        padding: 20px;
+    }
+}

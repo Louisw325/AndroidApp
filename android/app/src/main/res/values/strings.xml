@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Expense App</string>
+    <string name="total_label">Total Claim:</string>
+    <string name="add_receipt_desc">Add Receipt</string>
+    <string name="enter_amount_title">Enter Amount</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="error_creating_file">Error creating file</string>
+    <string name="no_camera_found">No camera app found</string>
+</resources>
